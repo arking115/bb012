@@ -59,7 +59,7 @@
                 <box size="0.4 0.4 0.15" />
             </geometry>
         </collision>
-        <xacro:inertial_box mass="2.0" x="0.4" y="0.4" z="0.15">
+        <xacro:inertial_box mass="0.75" x="0.4" y="0.4" z="0.15">
             <origin xyz="0.2 0 0.015" rpy="0 0 0"/>
         </xacro:inertial_box>
     </link>
@@ -148,7 +148,7 @@
                 <sphere radius="0.04"/>
             </geometry>
         </collision>
-        <xacro:inertial_sphere mass="0.1" radius="0.04">
+        <xacro:inertial_sphere mass="0.01" radius="0.04">
             <origin xyz="0 0 0" rpy="0 0 0"/>
         </xacro:inertial_sphere>
     </link>
@@ -179,7 +179,7 @@
                 <sphere radius="0.04"/>
             </geometry>
         </collision>
-        <xacro:inertial_sphere mass="0.1" radius="0.04">
+        <xacro:inertial_sphere mass="0.01" radius="0.04">
             <origin xyz="0 0 0" rpy="0 0 0"/>
         </xacro:inertial_sphere>
     </link>
@@ -211,7 +211,7 @@
             </geometry>
         </collision>
 
-        <xacro:inertial_sphere mass="0.1" radius="0.04">
+        <xacro:inertial_sphere mass="0.01" radius="0.04">
             <origin xyz="0 0 0" rpy="0 0 0"/>
         </xacro:inertial_sphere>
     </link>
@@ -242,7 +242,7 @@
                 <sphere radius="0.04"/>
             </geometry>
         </collision>
-        <xacro:inertial_sphere mass="0.1" radius="0.04">
+        <xacro:inertial_sphere mass="0.01" radius="0.04">
             <origin xyz="0 0 0" rpy="0 0 0"/>
         </xacro:inertial_sphere>
     </link>
